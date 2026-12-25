@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EG Sai Swagath | Contact</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #001f3f;
+      color: white;
+    }
+    header {
+      background-color: #001f3f;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+    }
+    .logo span {
+      color: #00bfff;
+    }
+    nav {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #00bfff;
+      text-decoration: underline;
+    }
+    .right-side {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .download-btn {
+        background-color: #ff1493;
+        color: white;
+        padding: 8px 15px;
+        height: 60px;
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    /* Contact Section */
+    .contact {
+      padding: 60px 20px;
+      min-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(to bottom, #001f3f, #001740);
+    }
+
+    .contact h2 {
+    font-size: 38px;
+    margin-bottom: 40px;
+    color: #00bfff;
+    }
+
+    .contact-info {
+    margin-bottom: 50px;
+    max-width: 600px;
+    text-align: left;
+    }
+    .contact-info p {
+    font-size: 18px;
+    margin: 10px 0;
+    }
+
+    .contact-form {
+    background-color: #002b5c;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #00bfff;
+    max-width: 600px;
+    width: 100%;
+    }
+    .contact-form input, 
+    .contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    }
+    .contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+    }
+    .contact-form button {
+    background-color: #ff1493;
+    color: white;
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    }
+    .contact-form button:hover {
+    background-color: #ff69b4;
+    }
+
+    img { max-width: 100%; }
+    * { box-sizing: border-box; }
+    .bg { object-fit: cover; object-position: top; }
+    .btns a { text-decoration: none; }
+    @media (max-width: 800px) {
+        header { flex-direction: column; gap: 12px; padding: 15px; }
+        nav { flex-wrap: wrap; justify-content: center; gap: 16px; }
+        .img { flex-direction: column; padding: 24px 16px; text-align: center; }
+        .bg { width: 260px; height: 260px; }
+        .media, .btns { justify-content: center; }
+        .row { flex-direction: column; align-items: center; }
+    }
+</style>
+</head>
+<body>
+<header>
+    <div class="logo">Port<span>folio</span></div>
+    <nav>
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./skills.html">Skills</a>
+        <a href="./services.html">Services</a>
+        <a href="./contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="contact">
+    <h2>Contact Me</h2>
+
+    <div class="contact-info">
+    <p><strong>Email:</strong> swagathsai08@gmail.com</p>
+    <p><strong>Phone:</strong> +91 9392920828</p>
+    <p><strong>Location:</strong> Anantapur, Andhra Pradesh, India</p>
+    </div>
+
+    <div class="contact-form">
+        <p><a href="mailto:swagathsai08@gmail.com" style="color:#00bfff;font-size:20px;font-weight:bold">Send me an email</a></p>
+    </div>
+</section>
+</body>
+</html>
