@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EG Sai Swagath | Services</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #001f3f;
+      color: white;
+    }
+    header {
+      background-color: #001f3f;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+    }
+    .logo span {
+      color: #00bfff;
+    }
+    nav {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #00bfff;
+      text-decoration: underline;
+    }
+    .right-side {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .download-btn {
+        background-color: #ff1493;
+        color: white;
+        padding: 8px 15px;
+        height: 60px;
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    /* Services Section */
+    .services {
+      padding: 60px 20px;
+      text-align: center;
+      background: linear-gradient(to bottom, #001f3f, #001740);
+      min-height: 100vh;
+    }
+    .services h2 {
+      font-size: 38px;
+      margin-bottom: 50px;
+      color: #00bfff;
+      letter-spacing: 1px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .row.center {
+      justify-content: center; /* centers the second row */
+    }
+
+    .service-card {
+      background: linear-gradient(135deg, #002b5c, #001740);
+      padding: 30px 20px;
+      width: 280px;
+      border-radius: 15px;
+      border: 2px solid #00bfff;
+      transition: 0.5s;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(0, 191, 255, 0.3);
+      text-align: left;
+    }
+    .service-card:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 10px 25px rgba(0, 191, 255, 0.5);
+    }
+    .service-card i {
+      font-size: 40px;
+      color: #ff1493;
+      margin-bottom: 15px;
+    }
+    .service-card h3 {
+      color: #00bfff;
+      margin-bottom: 12px;
+      font-size: 22px;
+    }
+    .service-card p {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+  
+    img { max-width: 100%; }
+    * { box-sizing: border-box; }
+    .bg { object-fit: cover; object-position: top; }
+    .btns a { text-decoration: none; }
+    @media (max-width: 800px) {
+        header { flex-direction: column; gap: 12px; padding: 15px; }
+        nav { flex-wrap: wrap; justify-content: center; gap: 16px; }
+        .img { flex-direction: column; padding: 24px 16px; text-align: center; }
+        .bg { width: 260px; height: 260px; }
+        .media, .btns { justify-content: center; }
+        .row { flex-direction: column; align-items: center; }
+    }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo">Port<span>folio</span></div>
+    <nav>
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./skills.html">Skills</a>
+        <a href="./services.html">Services</a>
+        <a href="./contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="services">
+    <h2>My Services</h2>
+
+    <!-- First Row (3 services) -->
+    <div class="row">
+      <div class="service-card">
+        <i class="fas fa-broom"></i>
+        <h3>Data Cleaning</h3>
+        <p>Remove duplicates, handle missing values, and prepare raw data for analysis.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-chart-line"></i>
+        <h3>Data Visualization</h3>
+        <p>Create interactive dashboards using Power BI, Tableau, and Excel for decision-making.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-search"></i>
+        <h3>Data Analysis</h3>
+        <p>Perform statistical analysis to uncover trends, patterns, and opportunities.</p>
+      </div>
+    </div>
+    <div class="row center">
+      <div class="service-card">
+        <i class="fas fa-file-alt"></i>
+        <h3>Reporting & Automation</h3>
+        <p>Automate reports and generate real-time analytics for faster business intelligence.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-lightbulb"></i>
+        <h3>Predictive Analysis</h3>
+        <p>Use Python and ML techniques to forecast trends and support strategic planning.</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

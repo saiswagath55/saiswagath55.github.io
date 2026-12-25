@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EG Sai Swagath | About</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #001f3f;
+            color: white;
+        }
+        header {
+            background-color: #001f3f;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+        }
+        .logo span {
+            color: #00bfff;
+        }
+        nav {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #00bfff;
+            text-decoration: underline;
+        }
+        .right-side {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .download-btn {
+            background-color: #ff1493;
+            color: white;
+            padding: 8px 15px;
+            height: 60px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .about {
+            padding: 60px 20px;
+            background-color: #002b5c;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            min-height: 80vh;
+        }
+        .about img {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #00bfff;
+            margin-bottom: 25px;
+        }
+        .about-text {
+            max-width: 700px;
+        }
+        .about-text h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+            color: #00bfff;
+        }
+        .about-text p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+    
+    img { max-width: 100%; }
+    * { box-sizing: border-box; }
+    .bg { object-fit: cover; object-position: top; }
+    .btns a { text-decoration: none; }
+    @media (max-width: 800px) {
+        header { flex-direction: column; gap: 12px; padding: 15px; }
+        nav { flex-wrap: wrap; justify-content: center; gap: 16px; }
+        .img { flex-direction: column; padding: 24px 16px; text-align: center; }
+        .bg { width: 260px; height: 260px; }
+        .media, .btns { justify-content: center; }
+        .row { flex-direction: column; align-items: center; }
+    }
+</style>
+</head>
+<body>
+    <header>
+        <div class="logo">Port<span>folio</span></div>
+        <nav>
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./skills.html">Skills</a>
+        <a href="./services.html">Services</a>
+        <a href="./contact.html">Contact</a>
+    </nav>
+    </header>
+    <section class="about" id="about">
+        <img src="./Screenshot_2025_0131_212244.jpg" alt="EG Sai Swagath" style="object-position: top">
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>
+                Hi, I'm <strong>EG SAI SWAGATH</strong>, a passionate <strong>Data Analyst</strong> 
+                skilled in turning raw data into meaningful insights.  
+                I have experience in <em>data visualization, statistical analysis, and predictive modeling</em>.  
+                My expertise includes tools like <strong>Python, SQL, Excel, Power BI, and Tableau</strong> 
+                to uncover trends and support data-driven decision-making.  
+                I enjoy solving real-world business problems and delivering clear, actionable insights.
+            </p>
+        </div>
+    </section>
+</body>
+</html>
